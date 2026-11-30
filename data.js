@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795406525823,
+  "lastUpdate": 1796011325680,
   "repoUrl": "https://github.com/embtom/ctprintf",
   "entries": {
     "Benchmark": [
@@ -1712,6 +1712,196 @@ window.BENCHMARK_DATA = {
             "value": 0.018043033612513443,
             "unit": "ns/iter",
             "extra": "iterations: 3\ncpu: 0.01803583015846588 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Thomas Willetal",
+            "username": "embtom",
+            "email": "t.willetal@googlemail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "30c177f013a8a984382ddf32e9492675cd0a6aba",
+          "message": "Merge pull request #7 from embtom/copilot/fix-benchmark-results-display\n\nPublish benchmark dashboard at gh-pages root",
+          "timestamp": "2026-10-06T04:52:38Z",
+          "url": "https://github.com/embtom/ctprintf/commit/30c177f013a8a984382ddf32e9492675cd0a6aba"
+        },
+        "date": 1796011324980,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "benchmark_ctprintf_hexadecimal",
+            "value": 22.005915586005603,
+            "unit": "ns/iter",
+            "extra": "iterations: 63662501\ncpu: 22.00212569405654 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_hexadecimal",
+            "value": 22.03827430530882,
+            "unit": "ns/iter",
+            "extra": "iterations: 63662501\ncpu: 22.03497352389596 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_hexadecimal",
+            "value": 22.039479960110256,
+            "unit": "ns/iter",
+            "extra": "iterations: 63662501\ncpu: 22.03557588791555 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_hexadecimal_mean",
+            "value": 22.02788995047489,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 22.024225035289348 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_hexadecimal_median",
+            "value": 22.03827430530882,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 22.034973523895957 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_hexadecimal_stddev",
+            "value": 0.019039903395941794,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 0.019140960605818345 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_hexadecimal_cv",
+            "value": 0.0008643543906724176,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 0.0008690866795607494 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_hexadecimal",
+            "value": 34.452630836095835,
+            "unit": "ns/iter",
+            "extra": "iterations: 40455770\ncpu: 34.45042049626047 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_hexadecimal",
+            "value": 34.81167690047676,
+            "unit": "ns/iter",
+            "extra": "iterations: 40455770\ncpu: 34.80600747433556 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_hexadecimal",
+            "value": 34.28890922110736,
+            "unit": "ns/iter",
+            "extra": "iterations: 40455770\ncpu: 34.28478563132034 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_hexadecimal_mean",
+            "value": 34.51773898589331,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 34.51373786730546 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_hexadecimal_median",
+            "value": 34.452630836095835,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 34.45042049626047 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_hexadecimal_stddev",
+            "value": 0.26739636315037507,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 0.26631723473364793 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_hexadecimal_cv",
+            "value": 0.007746636106717605,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 0.007716267526790479 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_mixed",
+            "value": 33.48845339441336,
+            "unit": "ns/iter",
+            "extra": "iterations: 41999053\ncpu: 33.48535222925143 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_mixed",
+            "value": 33.387170086906465,
+            "unit": "ns/iter",
+            "extra": "iterations: 41999053\ncpu: 33.381402028279055 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_mixed",
+            "value": 33.36782676980823,
+            "unit": "ns/iter",
+            "extra": "iterations: 41999053\ncpu: 33.36697922688876 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_mixed_mean",
+            "value": 33.41448341704268,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 33.41124449480641 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_mixed_median",
+            "value": 33.387170086906465,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 33.381402028279055 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_mixed_stddev",
+            "value": 0.06478587147833485,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 0.06458305914486043 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_ctprintf_mixed_cv",
+            "value": 0.0019388559945622726,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 0.0019329737674063444 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_mixed",
+            "value": 68.62506579692378,
+            "unit": "ns/iter",
+            "extra": "iterations: 20487280\ncpu: 68.61703100655626 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_mixed",
+            "value": 68.65690999488483,
+            "unit": "ns/iter",
+            "extra": "iterations: 20487280\ncpu: 68.65279075602035 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_mixed",
+            "value": 68.63731896083823,
+            "unit": "ns/iter",
+            "extra": "iterations: 20487280\ncpu: 68.63438699524771 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_mixed_mean",
+            "value": 68.63976491754894,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 68.6347362526081 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_mixed_median",
+            "value": 68.63731896083824,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 68.63438699524771 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_mixed_stddev",
+            "value": 0.016062386605429187,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 0.017882432906236194 ns\nthreads: 1"
+          },
+          {
+            "name": "benchmark_snprintf_mixed_cv",
+            "value": 0.00023400993031843205,
+            "unit": "ns/iter",
+            "extra": "iterations: 3\ncpu: 0.00026054493515383277 ns\nthreads: 1"
           }
         ]
       }
